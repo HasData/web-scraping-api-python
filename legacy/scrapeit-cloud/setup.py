@@ -9,7 +9,7 @@ with open(os.path.join(here, 'README.md'), 'r', encoding='utf-8') as f:
 setup(
     name='scrapeit-cloud',
     version='2.0.0',
-    description='Moved to web-scraping-api, the HasData web scraping API client for Python',
+    description='Moved to hasdata-web-scraping-api, the HasData web scraping API client for Python',
     long_description=readme,
     long_description_content_type='text/markdown',
     keywords='web scraping, web scraping api, web scraper, scraper, proxy, headless browser, hasdata',
@@ -28,5 +28,5 @@ setup(
         'Topic :: Software Development :: Libraries :: Python Modules',
     ],
     python_requires='>=3.8',
-    install_requires=['web-scraping-api>=2.0.0'],
+    install_requires=['hasdata-web-scraping-api>=2.0.0'],
 )

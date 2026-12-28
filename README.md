@@ -7,7 +7,7 @@ Get any web page as HTML, Markdown, text or JSON with the [Web Scraping API](htt
 ## Install
 
 ```bash
-pip install web-scraping-api
+pip install hasdata-web-scraping-api
 ```
 
 ## Quick start
@@ -90,7 +90,7 @@ This package was `scrapeit-cloud`, formerly Scrape-It.Cloud. Your API key stays 
 
 ```bash
 pip uninstall scrapeit-cloud
-pip install web-scraping-api
+pip install hasdata-web-scraping-api
 ```
 
 ```python

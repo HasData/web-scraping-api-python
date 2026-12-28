@@ -1,5 +1,5 @@
 # Publishes to PyPI on a version tag with OIDC trusted publishing, no stored token.
-# One-time setup on pypi.org: project web-scraping-api, Publishing, GitHub,
+# One-time setup on pypi.org: project hasdata-web-scraping-api, Publishing, GitHub,
 # repo HasData/web-scraping-api-python, workflow publish.yml.
 
 name: publish

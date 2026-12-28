@@ -10,7 +10,7 @@ with open(os.path.join(here, 'README.md'), 'r', encoding='utf-8') as f:
     readme = f.read()
 
 setup(
-    name='web-scraping-api',
+    name='hasdata-web-scraping-api',
     version=about['__version__'],
     description='Web scraping API client for Python: get any page as HTML, Markdown or JSON',
     long_description=readme,
